@@ -1,10 +1,10 @@
 {
   "MegaboxCrawler": {
-    "consecutive_zeros": 33,
-    "last_updated": "2026-12-27T12:58:42"
+    "consecutive_zeros": 34,
+    "last_updated": "2026-12-27T21:48:56"
   },
   "LotteCinemaCrawler": {
     "consecutive_zeros": 0,
-    "last_updated": "2026-12-27T12:58:44"
+    "last_updated": "2026-12-27T21:48:58"
   }
 }
